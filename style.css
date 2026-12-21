@@ -73,3 +73,12 @@
   align-self: center !important;
   white-space: nowrap !important;
 }
+
+
+/* PL DELIVERY — controle de quantidade direto no cartão do produto */
+.product-quantity{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:36px;padding:3px 6px;border-radius:10px;background:var(--product-button-bg,var(--lime));color:var(--product-button-text,#2e3716);font-weight:900}
+.product-quantity button{width:27px;height:27px;display:grid;place-items:center;border:0;border-radius:7px;background:transparent;color:inherit;font-size:19px;font-weight:900;cursor:pointer;touch-action:manipulation}
+.product-quantity button:hover{background:#00000012}
+.product-quantity span{min-width:15px;text-align:center;font-size:12px;font-weight:900}
+.product-quantity button:focus-visible,.add-btn:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+@media(max-width:620px){.product-quantity{gap:6px;min-height:34px;padding:2px 4px}.product-quantity button{width:25px;height:27px}}
