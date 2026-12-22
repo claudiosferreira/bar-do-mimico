@@ -301,3 +301,39 @@ body > main {
   body > .hero { margin-left: auto !important; margin-right: auto !important; }
   body > main { margin-left: auto !important; margin-right: auto !important; }
 }
+
+
+/* Filtros do cardápio: seleção evidente e resposta imediata ao toque/clique */
+#categories .category {
+  position: relative !important;
+  cursor: pointer !important;
+  -webkit-appearance: none;
+  appearance: none;
+  border: 2px solid #deded6 !important;
+  background: #fff !important;
+  color: #171717 !important;
+  box-shadow: 0 2px 0 rgba(0,0,0,.07) !important;
+  transition: background-color .16s ease, color .16s ease, border-color .16s ease, transform .16s ease, box-shadow .16s ease !important;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#categories .category:active {
+  transform: scale(.94) !important;
+  box-shadow: 0 0 0 4px rgba(216,243,92,.24) !important;
+}
+#categories .category.active,
+#categories .category[aria-pressed="true"] {
+  background: var(--lime, #d8f35c) !important;
+  color: #171717 !important;
+  border-color: var(--lime, #d8f35c) !important;
+  box-shadow: 0 4px 0 rgba(0,0,0,.12), 0 0 0 3px rgba(216,243,92,.22) !important;
+  font-weight: 900 !important;
+  transform: translateY(-2px) scale(1.02) !important;
+}
+#categories .category:focus-visible {
+  outline: 3px solid var(--coral, #ff795d) !important;
+  outline-offset: 4px !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  #categories .category { transition: none !important; }
+}
