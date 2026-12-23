@@ -21,6 +21,7 @@ class MainActivity : Activity() {
         super.onCreate(savedInstanceState)
         window.statusBarColor = Color.rgb(32, 41, 28)
         window.navigationBarColor = Color.rgb(32, 41, 28)
+        window.statusBarColor = Color.rgb(32, 41, 28)
         val root = FrameLayout(this)
         web = WebView(this)
         progress = ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal)
